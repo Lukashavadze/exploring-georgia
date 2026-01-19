@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Tbilisi",
+    "description": "The capital city with rich history and culture."
+  },
+  {
+    "name": "Batumi",
+    "description": "Black Sea resort city with beaches and nightlife."
+  },
+  {
+    "name": "Kazbegi",
+    "description": "Mountain destination with stunning peaks."
+  },
+  {
+    "name": "Svaneti",
+    "description": "Highland region with medieval towers."
+  },
+  {
+    "name": "Kutaisi",
+    "description": "Historic city near Prometheus Cave."
+  }
+]
